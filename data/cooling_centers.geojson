@@ -1,0 +1,48 @@
+{
+  "type": "FeatureCollection",
+  "name": "cooling_centers",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "site_name": "Harlem Community Hub",
+        "capacity": 140,
+        "status": "Open"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.9465, 40.8083]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_name": "Bronx Public Library Annex",
+        "capacity": 110,
+        "status": "Open"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.9092, 40.8154]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_name": "Brooklyn Resilience Center",
+        "capacity": 160,
+        "status": "Open"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.9395, 40.6672]
+      }
+    }
+  ]
+}

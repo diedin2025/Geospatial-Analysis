@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "heat_priority_zones",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "HPZ-01",
+        "neighborhood": "Harlem East",
+        "heat_score": 91,
+        "vulnerability": "High",
+        "cooling_gap": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-73.9510, 40.8050],
+          [-73.9425, 40.8050],
+          [-73.9425, 40.8115],
+          [-73.9510, 40.8115],
+          [-73.9510, 40.8050]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "HPZ-02",
+        "neighborhood": "South Bronx",
+        "heat_score": 96,
+        "vulnerability": "Very High",
+        "cooling_gap": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-73.9150, 40.8110],
+          [-73.9030, 40.8110],
+          [-73.9030, 40.8190],
+          [-73.9150, 40.8190],
+          [-73.9150, 40.8110]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "HPZ-03",
+        "neighborhood": "Central Brooklyn",
+        "heat_score": 88,
+        "vulnerability": "High",
+        "cooling_gap": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-73.9460, 40.6635],
+          [-73.9340, 40.6635],
+          [-73.9340, 40.6715],
+          [-73.9460, 40.6715],
+          [-73.9460, 40.6635]
+        ]]
+      }
+    }
+  ]
+}
